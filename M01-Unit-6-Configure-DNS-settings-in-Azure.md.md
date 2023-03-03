@@ -1,1 +1,0 @@
-M01-Unit 6 Configure DNS settings in Azure.md
