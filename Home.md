@@ -13,7 +13,7 @@
 
 > **상단에 연습번호, 작업번호, 항목 번호를 확인하세요.**
 
-[랩 01 - Azure Active Directory ID 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_01%E2%80%90Manage_Azure_AD_Identities)
+[M01-단원 4 Azure에서 가상 네트워크 설계 및 구현](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/wiki/M01%E2%80%90Unit-4-Design-and-implement-a-Virtual-Network-in-Azure.md)
 
 
 
