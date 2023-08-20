@@ -9,4 +9,26 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/dd290cc5-07d4-48bd-a47e-2f82159b91bb)
 
 
+# 작업8 - 1번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/38ed788e-4786-4069-a390-4a0eeee7fb4b)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/5cd21120-677d-4d1f-b702-26c2bc41cbde)
+
+
+# 작업9 - 1번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/8d063f91-b39e-4de0-a341-6402833c73bf)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/b1f890dd-0f26-428a-811c-ceff27d7375c)
+
+
+
+
+
+
+
+
+
+
 
