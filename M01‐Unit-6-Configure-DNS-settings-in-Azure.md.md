@@ -8,3 +8,11 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/574c64ea-7514-4552-8605-e2cc1f6a5d87)
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/444ca209-ef7c-4dca-b10b-9377559e7434)
+
+# 작업 3 - 1번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/f90ae3a0-14bc-4fe4-ab4b-ed80470cf62d)
+
+# 작업 3 - 3번
+* 메모장에 붙였다가 클라우드셀에서 실행할 것.
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/0f1ded78-01e6-4ea0-96fa-52ef700a6b1f)
