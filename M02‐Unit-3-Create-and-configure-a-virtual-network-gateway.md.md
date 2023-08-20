@@ -4,6 +4,8 @@
 
 # 작업1 - 1번
 * 스토리지 만들기를 바로 선택.
+* 이후 실습 스텝은 가이드대로 진행
+
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/dd290cc5-07d4-48bd-a47e-2f82159b91bb)
 
 
