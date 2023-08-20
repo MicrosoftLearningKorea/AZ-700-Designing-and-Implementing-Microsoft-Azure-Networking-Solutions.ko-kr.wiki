@@ -6,3 +6,16 @@
 * 메모장에 옮겨서 실행할 것.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/d6973bb1-7891-42a3-8c79-e67dcb0ea98b)
+
+# 작업 2 - 6번
+
+* 관리자 계정과 비밀번호는 "azuredeploy.parameters.json"파일안에 있음.
+* **TestUser/TestPa$$w0rd!"**
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/92687772-f3ab-49ea-abd9-3314e214cc7a)
+
+# 작업 2 - 8번 ~ 10번
+* TestVM1 의 사설 IP를 체크해두고, ManufacturingVM 으로 접속 할것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/d04af051-712b-4e1d-8f89-b85f0003e855)
+
+
