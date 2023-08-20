@@ -22,6 +22,8 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/b1f890dd-0f26-428a-811c-ceff27d7375c)
 
+# 작업10 - 2번
+* 그림은 각각 미국 서부와 북유럽 으로 설정되어 있는데,, 미국동부와 서유럽이 맞음.
 
 
 
