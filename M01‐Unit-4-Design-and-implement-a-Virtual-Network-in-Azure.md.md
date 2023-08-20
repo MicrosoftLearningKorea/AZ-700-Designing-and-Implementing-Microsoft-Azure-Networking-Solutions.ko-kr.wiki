@@ -16,7 +16,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/48f7cd29-1f06-4c04-824f-ed4ab14eab7b)
 
 # 실습 - 작업4
-* **ResearchVnet** 리전을 잘 확인할것 - 동남아시
+* **ResearchVnet** 리전을 잘 확인할것 - 동남아시아
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/e753ee61-4eb9-4276-9d36-18437b5b912d)
 
 
