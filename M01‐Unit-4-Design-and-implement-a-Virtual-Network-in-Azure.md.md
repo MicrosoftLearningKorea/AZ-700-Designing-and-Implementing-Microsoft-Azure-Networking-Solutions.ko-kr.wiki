@@ -8,15 +8,15 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/3f0fac7e-48b9-43d1-b14a-f85ff19d4209)
 
 # 실습 - 작업2 - 3번
-* 리전을 잘 확인할것 - 미국동부
+* **CoreServicesVnet** 리전을 잘 확인할것 - 미국동부
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/2355ae83-0064-40ab-96f0-93627f90c248)
 
 # 실습 - 작업3
-* 리전을 잘 확인할것 - 서유럽
+* **ManufacturingVnet** 리전을 잘 확인할것 - 서유럽
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/48f7cd29-1f06-4c04-824f-ed4ab14eab7b)
 
 # 실습 - 작업4
-* 리전을 잘 확인할것 - 동남아시
+* **ResearchVnet** 리전을 잘 확인할것 - 동남아시
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/e753ee61-4eb9-4276-9d36-18437b5b912d)
 
 
