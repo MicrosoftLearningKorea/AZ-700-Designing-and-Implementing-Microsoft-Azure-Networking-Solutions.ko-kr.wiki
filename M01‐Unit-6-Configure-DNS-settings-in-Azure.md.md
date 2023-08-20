@@ -16,3 +16,15 @@
 # 작업 3 - 3번
 * 메모장에 붙였다가 클라우드셀에서 실행할 것.
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/0f1ded78-01e6-4ea0-96fa-52ef700a6b1f)
+
+# 작업 4 - RDP 연결
+* 화면 UI가 업데이트 되었음. 아래 이미지 참고.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/e91e0bf9-085f-4b7f-8c79-16d2eb2975e0)
+
+
+# 작업 4 - 6번, 7번
+* 관리자 계정과 비밀번호는 "azuredeploy.parameters.json"파일안에 있음.
+* **TestUser/TestPa$$w0rd!"**
+
+
