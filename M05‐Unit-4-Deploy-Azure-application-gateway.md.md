@@ -22,6 +22,9 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/ea1ba53e-9b2c-4e54-b6e7-ac8e7fcadac0)
 
 
+# 작업 2 - 2 번
+* M5 폴더를 찾아볼것.
 
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/b3d67fec-fbe6-4663-b5e9-b2ef88efd5cc)
 
 
