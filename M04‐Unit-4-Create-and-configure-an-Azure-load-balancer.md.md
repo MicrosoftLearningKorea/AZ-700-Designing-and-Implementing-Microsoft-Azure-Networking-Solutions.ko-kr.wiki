@@ -8,3 +8,17 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/cdd8e02d-f015-4bc1-8759-e70754f76da1)
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/6f62faab-e687-4865-84c8-a14cc1b5fb28)
+
+# 작업 2 - 1번
+* 클라우드셀이 없다면 아래 그림 처럼 생성 클릭
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/030c9f5c-6732-4529-a72c-9d9d8e01c8a4)
+
+
+# 작업 2 - 2번
+* "F:\Allfiles\Exercises\M04" 경로를 찾을 것.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/6d7d4b09-2f69-4cb1-a6af-4699ab1421d9)
+
+
+
