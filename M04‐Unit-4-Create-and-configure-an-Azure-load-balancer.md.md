@@ -17,8 +17,21 @@
 
 # 작업 2 - 2번
 * "F:\Allfiles\Exercises\M04" 경로를 찾을 것.
+* 스크립트 작업은 가능하면 메모장에 담았다가 작업할 것.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/6d7d4b09-2f69-4cb1-a6af-4699ab1421d9)
+
+# 작업 3 - 5번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/105f9ee2-3d4c-44af-a4b9-8e96a0cfb14d)
+
+# 작업 3 - 5번
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/f501a7de-f8ff-4001-9da8-0b8b7b29218c)
+
+
+
+
+
 
 
 
