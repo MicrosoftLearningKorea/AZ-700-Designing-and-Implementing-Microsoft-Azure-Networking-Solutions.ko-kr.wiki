@@ -22,5 +22,8 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/ea1ba53e-9b2c-4e54-b6e7-ac8e7fcadac0)
 
 
+# 작업 2 - 3번
+* 가상머신 생성시에 오류가 나면 ContosoVNet에 BackEndSubnet이 생성되어 있는지 확인할것.
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/3dc6e13c-2bb4-4e2b-bb51-deac6b676019)
 
 
