@@ -5,6 +5,6 @@
 
 # 연습 1 - 작업 1 - 4번 ~ 5번
 
-> 참고: UI에 서브넷을 추가하는 옵션이 없는 경우 단계를 완료하고 게이트웨이를 만든 후 백 엔드 서브넷을 추가합니다.
+> 참고: UI에 서브넷을 추가하는 옵션이 없는 경우 단계를 완료하고 게이트웨이를 만든 후 백 엔드 서브넷을 추가한다.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/2d5df9b1-e5a3-4900-ae3f-ce41834b78e5)
