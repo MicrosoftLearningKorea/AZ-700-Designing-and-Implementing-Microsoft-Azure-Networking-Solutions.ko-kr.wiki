@@ -14,7 +14,17 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/ddf8778a-8212-4e5f-9fca-b95c46764a66)
 
+# 작업 6 - DDoS 경고 구성 - 6번
 
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/c932d509-2cd4-4607-b83e-a5fcb4fb815f)
+
+# 작업 6 - DDoS 경고 구성 - 9번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/aa0d5f74-4d53-45bb-893e-3bbd917c8477)
+
+# 작업 6 - DDoS 경고 구성 - 10번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/3d0b1501-8372-426d-b037-5487756af985)
 
 
 
