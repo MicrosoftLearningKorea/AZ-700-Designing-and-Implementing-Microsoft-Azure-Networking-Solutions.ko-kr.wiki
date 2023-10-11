@@ -8,6 +8,7 @@
 
 # 작업 1   
 * 아래 그림을 참고한다.   
+* Spoke-01과 Spoke-02를 유사하게 설정한다.   
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/c20ab17a-e03c-4673-855d-4ba1d17b232a)   
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/cc68e382-8d8f-4d8b-83ac-38a540e9e02b)   
 
