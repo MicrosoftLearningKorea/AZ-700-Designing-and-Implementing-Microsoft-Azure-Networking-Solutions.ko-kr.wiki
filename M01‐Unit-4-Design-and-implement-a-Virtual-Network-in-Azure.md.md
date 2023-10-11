@@ -10,8 +10,15 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/3f0fac7e-48b9-43d1-b14a-f85ff19d4209)
 
 # 작업2 - 3번
+* GatewaySubnet의 경우 Virtual Network Gateway 템플릿을 선택하기
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/43f9a97f-9fd5-4f96-9188-416a9c2fcd2b)
+
+
 * **CoreServicesVnet** 리전을 잘 확인할것 - 미국동부
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/2355ae83-0064-40ab-96f0-93627f90c248)
+
+
+
 
 # 작업3
 * **ManufacturingVnet** 리전을 잘 확인할것 - 서유럽
