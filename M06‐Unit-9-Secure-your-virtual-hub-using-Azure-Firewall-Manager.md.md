@@ -22,7 +22,9 @@
 * IP를 복사해둔다.(나중에 사용)
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/f88f727d-52f8-4985-97e9-9b6a6f8e1126)
 
+# 작업 5
 
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/8dae1fb9-dde2-4929-95b4-761f303aa7c5)
 
 
 
