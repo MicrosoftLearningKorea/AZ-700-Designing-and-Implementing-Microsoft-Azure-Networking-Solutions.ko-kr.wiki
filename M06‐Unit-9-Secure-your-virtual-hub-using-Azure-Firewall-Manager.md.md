@@ -18,6 +18,9 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/b5833437-4cdb-4cc5-9580-a5e42c08c25c)
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/d5c728e0-7f9e-4564-aba5-a26b91598925)
 
+# 작업 2 - 18번, 19번 
+* IP를 복사해둔다.(나중에 사용)
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/f88f727d-52f8-4985-97e9-9b6a6f8e1126)
 
 
 
