@@ -4,6 +4,7 @@
 
 # 지시사항
 * "미국 동부"지역을 사용한다
+
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/ae8a1764-1b6d-47ab-ad95-74d32d8ddc0e)
 
 # 작업 2 - 7번, 8번
