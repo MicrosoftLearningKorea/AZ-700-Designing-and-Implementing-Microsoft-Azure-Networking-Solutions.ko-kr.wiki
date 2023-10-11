@@ -13,7 +13,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/cc68e382-8d8f-4d8b-83ac-38a540e9e02b)   
 
 # 작업 2 - 3번 ~ 11번
-* 아래 그림을 순서대로 참고한다.   
+* 생성작업에는 30분정도 소요.   
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/45be4a3f-36d5-4955-a63e-21bfbe686ff5)
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/b5833437-4cdb-4cc5-9580-a5e42c08c25c)
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/d5c728e0-7f9e-4564-aba5-a26b91598925)
