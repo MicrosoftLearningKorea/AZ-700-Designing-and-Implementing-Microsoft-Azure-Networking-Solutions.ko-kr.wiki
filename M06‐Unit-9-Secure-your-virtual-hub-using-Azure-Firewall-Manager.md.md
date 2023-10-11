@@ -26,5 +26,7 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/8dae1fb9-dde2-4929-95b4-761f303aa7c5)
 
+# 작업 6 - 4번
+![image](https://github.com/MicrosoftLearningKorea/AZ-700-Designing-and-Implementing-Microsoft-Azure-Networking-Solutions.ko-kr/assets/24690076/89edd3b8-a2de-4bec-b28e-c59bcf315afc)
 
 
